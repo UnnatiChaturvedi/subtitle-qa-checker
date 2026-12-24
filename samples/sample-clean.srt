@@ -1,0 +1,12 @@
+1
+00:00:01,000 --> 00:00:03,500
+We leave at dawn tomorrow.
+
+2
+00:00:04,000 --> 00:00:07,000
+Then tonight, we pack
+everything we own.
+
+3
+00:00:07,500 --> 00:00:10,000
+Are you sure about this?

@@ -1,0 +1,31 @@
+1
+00:00:01,000 --> 00:00:02,000
+This subtitle is far too long to read in one single second of screen time.
+
+2
+00:00:03,000 --> 00:00:06,500
+This line is deliberately longer than forty-two characters, so it should be flagged.
+
+3
+00:00:07,000 --> 00:00:10,000
+Three lines
+in one subtitle
+is one line too many.
+
+4
+00:00:10,500 --> 00:00:13,000
+This one overlaps
+the next subtitle.
+
+5
+00:00:12,800 --> 00:00:15,000
+See? We collide.
+
+6
+00:00:15,500 --> 00:00:16,000
+Blink.
+
+7
+00:00:17,000 --> 00:00:26,000
+And this one stays on screen
+far longer than it should.
